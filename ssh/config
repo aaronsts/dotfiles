@@ -17,3 +17,12 @@ Host mini
   UseKeychain yes
   IdentityFile ~/.ssh/id_ed25519
   ServerAliveInterval 30
+
+Host mini-tailscale
+  Hostname 100.72.248.80
+  HostKeyAlias Aarons-Mac-Mini.local
+  User rnsts
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519
+  ServerAliveInterval 30
