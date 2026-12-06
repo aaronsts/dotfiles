@@ -3,8 +3,10 @@
 
 [tools]
 node = "24"
+"npm:appium" = "latest"
 "pipx:auto-editor" = "latest"
 "pipx:mlx-whisper" = "latest"
+pnpm = "12.11.2"
 python = "3.12"
 uv = "latest"
 

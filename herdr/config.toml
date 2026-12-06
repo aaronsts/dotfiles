@@ -15,6 +15,7 @@ split_horizontal = "prefix+shift+d"   # ghostty cmd+shift+d
 close_workspace = "prefix+shift+q"    # moved off prefix+shift+d
 close_pane = "prefix+w"             # ghostty cmd+w
 workspace_picker = ""               # freed prefix+w for close_pane
+open_worktree = "prefix+shift+o"      # new_worktree is prefix+shift+g
 zoom = "prefix+shift+enter"           # ghostty cmd+shift+enter
 focus_pane_up = "prefix+alt+up"       # ghostty cmd+alt+arrows
 focus_pane_down = "prefix+alt+down"

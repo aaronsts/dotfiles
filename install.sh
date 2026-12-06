@@ -68,7 +68,10 @@ link "$DOTFILES/ghostty/config"       "$HOME/.config/ghostty/config"
 link "$DOTFILES/ohmyposh/prompt.omp.yaml" "$HOME/.config/ohmyposh/prompt.omp.yaml"
 link "$DOTFILES/pi/settings.json"       "$HOME/.pi/agent/settings.json"
 link "$DOTFILES/pi/extensions"          "$HOME/.pi/agent/extensions"
-link "$DOTFILES/claude/skills/test-triage" "$HOME/.claude/skills/test-triage"
+link "$DOTFILES/claude/CLAUDE.md"        "$HOME/.claude/CLAUDE.md"
+for skill in "$DOTFILES"/claude/skills/*/; do
+  link "${skill%/}" "$HOME/.claude/skills/$(basename "$skill")"
+done
 link "$DOTFILES/monsterbrew/dev.sh"     "$HOME/.config/monsterbrew/dev.sh"
 link "$DOTFILES/monsterbrew/prod.sh"    "$HOME/.config/monsterbrew/prod.sh"
 link "$DOTFILES/mise/config.toml"       "$HOME/.config/mise/config.toml"

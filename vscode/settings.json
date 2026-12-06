@@ -2,16 +2,16 @@
   "workbench.iconTheme": "bearded-icons",
   "editor.formatOnSave": true,
   "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "files.associations": {
-    "*.css": "tailwindcss"
+    "*.css": "tailwindcss",
   },
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "claudeCode.preferredLocation": "sidebar",
   "window.nativeTabs": true,
   "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit"
+    "source.fixAll.eslint": "explicit",
   },
   "eslint.validate": ["javascript", "typescript", "typescriptreact"],
 
@@ -32,8 +32,10 @@
   "gitlens.gitCommands.skipConfirmations": [
     "fetch:command",
     "stash-push:command",
-    "pull:command"
+    "pull:command",
   ],
   "diffEditor.ignoreTrimWhitespace": false,
-  "explorer.confirmDelete": false
+  "explorer.confirmDelete": false,
+  "js/ts.experimental.useTsgo": true,
+  "extensions.ignoreRecommendations": true,
 }
