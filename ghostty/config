@@ -3,8 +3,8 @@
 font-family = "JetBrainsMono Nerd Font"
 font-size = 16
 
-# Using Ghostty's default theme for now.
-# Browse options with `ghostty +list-themes`, then set e.g.  theme = "catppuccin-mocha"
+# Sonoran Dusk, ported from Rex; lives in ~/.config/ghostty/themes/sonoran-dusk
+theme = sonoran-dusk
 
 window-padding-x = 16
 window-padding-y = 16
