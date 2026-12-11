@@ -1,5 +1,7 @@
 When reporting information to me, be extremely concise and sacrifice grammar for the sake of concision.
 
+When I ask whether a design, architecture or tooling choice is a good idea, use the `devils-advocate` skill.
+
 ## Workflow
 
 Holds in every repo unless its CLAUDE.md says otherwise.
